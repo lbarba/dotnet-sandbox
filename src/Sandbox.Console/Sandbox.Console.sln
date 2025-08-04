@@ -5,6 +5,19 @@ VisualStudioVersion = 17.14.36310.24 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sandbox.Console", "Sandbox.Console\Sandbox.Console.csproj", "{5ECD5130-12ED-49EB-88E0-F63A0EE8FE46}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{11694FF4-512B-46BD-9A63-4988078EFE11}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sandbox.Console.Tests", "..\..\tests\Sandbox.Console.Tests\Sandbox.Console.Tests.csproj", "{566FBDA2-7EDC-4136-94B1-1029FEA6EC71}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{108E9AE4-6901-4DAA-B304-6BDA160F638F}"
+	ProjectSection(SolutionItems) = preProject
+		..\..\.editorconfig = ..\..\.editorconfig
+		..\..\Directory.Build.props = ..\..\Directory.Build.props
+		..\..\Directory.Packages.props = ..\..\Directory.Packages.props
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,9 +28,17 @@ Global
 		{5ECD5130-12ED-49EB-88E0-F63A0EE8FE46}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5ECD5130-12ED-49EB-88E0-F63A0EE8FE46}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5ECD5130-12ED-49EB-88E0-F63A0EE8FE46}.Release|Any CPU.Build.0 = Release|Any CPU
+		{566FBDA2-7EDC-4136-94B1-1029FEA6EC71}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{566FBDA2-7EDC-4136-94B1-1029FEA6EC71}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{566FBDA2-7EDC-4136-94B1-1029FEA6EC71}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{566FBDA2-7EDC-4136-94B1-1029FEA6EC71}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{5ECD5130-12ED-49EB-88E0-F63A0EE8FE46} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{566FBDA2-7EDC-4136-94B1-1029FEA6EC71} = {11694FF4-512B-46BD-9A63-4988078EFE11}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {948794F9-6828-4EF3-8647-A08A3D2CB4A3}
